@@ -1,4 +1,4 @@
-FROM alpine:3.22.2@sha256:4b7ce07002c69e8f3d704a9c5d6fd3053be500b7f1c69fc0d80990c2ad8dd412
+FROM alpine:3.24.2@sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6
 
 LABEL repository="https://github.com/nkeor/dnscontrol-action"
 LABEL maintainer="Namkhai B. <nk@nkeor.me>"
@@ -8,8 +8,8 @@ LABEL "com.github.actions.description"="Deploy your DNS configuration to multipl
 LABEL "com.github.actions.icon"="cloud"
 LABEL "com.github.actions.color"="yellow"
 
-ENV DNSCONTROL_VERSION="4.37.1"
-ENV DNSCONTROL_CHECKSUM="4105d69ff05dd9e9ddcba898bcb85e4f4f6907248dbafe8a36ea26844313d237"
+ENV DNSCONTROL_VERSION="5.4.0"
+ENV DNSCONTROL_CHECKSUM="e0eb56cfc8c37b30460c5ef8ffbe635e983a7ddaebe0680824d76f92874e7916"
 ENV USER=dnscontrol-user
 
 RUN apk -U --no-cache upgrade && \
